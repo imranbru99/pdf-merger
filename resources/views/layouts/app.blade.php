@@ -125,6 +125,7 @@
     <div class="wrap nav">
         <a class="brand" href="{{ route('home') }}">PdfS<span>pire</span> Forge</a>
         <nav class="nav-links">
+            <a href="{{ route('workspace') }}">Workspace</a>
             <a href="{{ route('services') }}">Services</a>
             <a href="{{ route('about') }}">About</a>
             <a href="{{ route('blog.index') }}">Journal</a>

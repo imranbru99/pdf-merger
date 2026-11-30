@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "imranbru99/pdf-merger",
     "type": "project",
-    "description": "PdfSpire Forge turns PDF Merger into a branded product repo: distinctive UI, Filament overview, seeded scenarios, AI chatbot FAQ, and install docs for document pipelines and export handoffs (ops edition).",
+    "description": "PdfSpire Forge is a production-ready PDF Merger product: crisp user tool screen, admin KPI overview, knowledge base, AI assist hooks, and a unique install path for document pipelines and export handoffs \u2014 Optimized for PDF Merger handoffs in San Diego (team edition).",
     "keywords": [
         "laravel",
         "filament",
